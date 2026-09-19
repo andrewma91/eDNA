@@ -216,9 +216,14 @@ def streams_figure(df, out_path):
 
 if __name__ == "__main__":
     os.makedirs(FIG_DIR, exist_ok=True)
+
     d = load_dolphin(f"{DATA_DIR}/dolphin/41598_2025_12916_MOESM2_ESM.csv")
     dolphin_figure(d, f"{FIG_DIR}/dolphin_two_panel.png")
+    print("dolphin done")
     jo = load_jo(f"{DATA_DIR}/jo_tanks/ece34802-sup-0005-tables4.xlsx")
     jo_figure(jo, f"{FIG_DIR}/jo_tanks_two_panel.png")
+    print("tanks done")
     streams = load_streams(f"{DATA_DIR}/streams/Raw_data_supplement_partsizevsmollength.csv")
     streams_figure(streams, f"{FIG_DIR}/streams_two_panel.png")
+    print("streams done")
+    print(f"\n saved to {FIG_DIR}/")
