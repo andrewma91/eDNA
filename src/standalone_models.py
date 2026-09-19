@@ -1,16 +1,4 @@
-"""
-Step 3: Standalone models for each experiment on its own terms (its own
-native covariates), predicting ELAPSED TIME SINCE RELEASE from
-concentration -- the practical "molecular clock" use case -- rather than
-predicting concentration from time. This matches the Carp/Warming model
-design (04_carp_warming_time_model.py): concentration is normalized per
-series to its own maximum (the first/pulse-release timepoint), then
-log-transformed polynomial concentration features predict time.
-
-Run: python 03_standalone_models.py
-Output: ../output/standalone_results.csv, and per-dataset predicted-age-
-        vs-observed-age figures in ../figures/
-"""
+#step 3
 import os
 import numpy as np
 import pandas as pd
@@ -172,4 +160,3 @@ if __name__ == "__main__":
 
     pd.DataFrame(results).to_csv(f"{OUT_DIR}/standalone_results.csv", index=False)
     print(f"\nSaved {OUT_DIR}/standalone_results.csv/ figs to {FIG_DIR}/")
-
