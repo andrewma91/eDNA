@@ -1,4 +1,4 @@
-# prereq: harmonize_data.py
+# step 2
 import os
 import numpy as np
 import pandas as pd
