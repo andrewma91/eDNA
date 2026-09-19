@@ -1,4 +1,4 @@
-# load and harmonize data, then run this
+#step 1. first load and harmonize data
 import os
 import numpy as np
 import pandas as pd
