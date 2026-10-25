@@ -24,4 +24,7 @@ echo "5/5: two panel diagnostic plots (observed | predicted with CI)"
 python3 plots.py
 
 echo
+python3 savemodels.py
+
+echo
 echo "Done. check ../output/ and ../figures/"
