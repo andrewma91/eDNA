@@ -1,0 +1,46 @@
+{
+  "dolphin": {
+    "inputs": [
+      "conc_norm",
+      "length_bp"
+    ],
+    "n_train": 120
+  },
+  "jo_tanks": {
+    "inputs": [
+      "conc_norm",
+      "temperature_c",
+      "biomass"
+    ],
+    "n_train": 518
+  },
+  "streams": {
+    "inputs": [
+      "conc_norm",
+      "particle_um",
+      "length_bp"
+    ],
+    "n_train": 573
+  },
+  "carp": {
+    "inputs": [
+      "c02_norm",
+      "c10_norm",
+      "temp"
+    ],
+    "n_train": 61
+  },
+  "steelhead": {
+    "inputs": [
+      "c02_norm",
+      "c10_norm",
+      "temp"
+    ],
+    "n_train": 65
+  },
+  "_built_with": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  }
+}
