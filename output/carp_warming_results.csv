@@ -1,0 +1,5 @@
+species,test,R2
+CARP,within_species_LOGO,0.8055806944300654
+STLHD,within_species_LOGO,0.9386441220651831
+carp_to_steelhead,cross_species,0.7550229668848033
+steelhead_to_carp,cross_species,0.7755722930425086
