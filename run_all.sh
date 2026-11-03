@@ -4,27 +4,33 @@
 set -e
 cd "$(dirname "$0")/src"
 
-echo "1/5: harmonizing raw data"
+echo "harmonizing raw data"
 python3 harmonize_data.py
 
 echo
-echo "2/5: training + validating pooled cross experiment model"
+echo "training + validating pooled cross experiment model"
 python3 trainPooledModel.py
 
 echo
-echo "3/5: standalone per-dataset models (Dolphin, Jo Tanks, Streams)"
+echo "standalone per-dataset models (Dolphin, Jo Tanks, Streams)"
 python3 standalone_models.py
 
 echo
-echo "4/5: carp/warming elapsed time model + cross species test"
+echo "carp/warming elapsed time model + cross species test"
 python3 carp_warming.py
 
 echo
-echo "5/5: two panel diagnostic plots (observed | predicted with CI)"
+echo "two panel diagnostic plots (observed | predicted with CI)"
 python3 plots.py
 
 echo
 python3 savemodels.py
+
+echo; echo "raw vs normalized"
+python3 raw_vs_normalized.py
+
+echo; echo "pooled figs"
+python3 pooled_figures.py
 
 echo
 echo "Done. check ../output/ and ../figures/"
