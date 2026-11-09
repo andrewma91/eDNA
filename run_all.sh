@@ -29,4 +29,4 @@ echo; echo "dolphin detection rule sensitivity"
 python3 dolphin_sensitivity.py
 echo; echo "workflow figure"
 python3 workflow_figure.py
-echo; echo "Done. check ../output/ and ../figures/"
+echo; echo "Done. results: ../output/   figures: ../figures/   saved models: ../output/models/"
