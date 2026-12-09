@@ -1,12 +1,10 @@
-# to do - update output folder
-
-# eDNA [NAME]
+# eDNA Chronos
 Predicting environmental DNA (eDNA) decay and time passed since release, using data from four independent eDNA decay experiments.
 
 ## What this repo does
 
-Four published eDNA decay datasets (different species, labs, temperatures, and measured covariates) are harmonized into a common format, then modeled two ways:
-### ADD TWO WAYS
+Four published eDNA decay datasets (different species, labs, temperatures, and measured covariates) are harmonized into a common format, then modeled two ways.
+
 ---
 ## Repo structure
 
@@ -38,19 +36,6 @@ bash run_all.sh
 ```
 
 (If pip complains about an "externally managed environment," use `pip install -r requirements.txt --break-system-packages` instead.)
-
-### Running steps individually
-
-Each script in `src/` can also be run on its own. For example:
-```bash
-cd src
-python3 harmonize_data.py
-```
-Scripts must be run in numbered order the first time, since later scripts read the output of earlier ones (ex. `trainPooledModel.py` reads `output/pooled_4of4.csv`, produced by `harmonize_data.py`).
-
-## What each script does
-
- - update + add limitations
 
 ## Data sources
 
